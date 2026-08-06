@@ -1,0 +1,18 @@
+# macOS junk
+.DS_Store
+**/.DS_Store
+
+# Compiled build output only
+Builds/**/build/
+
+# Xcode personal/user files
+**/xcuserdata/
+*.xcuserstate
+
+# Xcode generated caches
+DerivedData/
+*.dSYM
+*.dSYM.zip
+
+# JUCE backup files
+*.jucer.bak
